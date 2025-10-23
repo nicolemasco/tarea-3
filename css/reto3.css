@@ -1,0 +1,53 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Header y footer según tu estilo */
+header {
+    position: relative;
+    width: 100%;
+    background-color: #005cb8;
+    color: #fff;
+    padding: 10px;
+}
+
+footer {
+    width: 100%;
+    background-color: #005cb8;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Botón */
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Título */
+h2 {
+    color: #333;
+}
